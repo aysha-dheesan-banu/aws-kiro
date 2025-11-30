@@ -1,0 +1,245 @@
+/* Mobile Responsive Styles */
+
+@media (max-width: 768px) {
+    /* Header */
+    .app-header {
+        padding: 0.75rem 1rem;
+    }
+
+    .app-header h1 {
+        font-size: 1.2rem;
+    }
+
+    /* Navigation */
+    .nav-btn {
+        font-size: 0.9rem;
+        padding: 0.75rem 0.5rem;
+        min-width: 80px;
+    }
+
+    /* Main Content */
+    .app-main {
+        padding: 1rem;
+    }
+
+    .view h2 {
+        font-size: 1.5rem;
+    }
+
+    /* Forms */
+    .measurement-form {
+        padding: 1.5rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+
+    /* Buttons - Ensure minimum touch target size */
+    .btn {
+        min-height: 48px;
+        min-width: 48px;
+        padding: 0.875rem 1.25rem;
+    }
+
+    .btn-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    /* Logbook Controls */
+    .logbook-controls {
+        flex-direction: column;
+    }
+
+    .search-input {
+        width: 100%;
+    }
+
+    .filter-group {
+        width: 100%;
+    }
+
+    .filter-select {
+        flex: 1;
+    }
+
+    .export-controls {
+        flex-direction: column;
+    }
+
+    .export-controls .btn {
+        width: 100%;
+    }
+
+    /* Table */
+    .logbook-table {
+        font-size: 0.85rem;
+    }
+
+    .logbook-table th,
+    .logbook-table td {
+        padding: 0.75rem 0.5rem;
+    }
+
+    /* Hide less important columns on mobile */
+    .logbook-table .gps-cell,
+    .logbook-table th:nth-child(6) {
+        display: none;
+    }
+
+    /* Stats Grid */
+    .chart-stats,
+    .report-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat-card {
+        padding: 1rem;
+    }
+
+    .stat-value {
+        font-size: 1.5rem;
+    }
+
+    /* Chart */
+    .chart-container {
+        height: 300px;
+    }
+
+    /* Toast */
+    .toast {
+        bottom: 1rem;
+        right: 1rem;
+        left: 1rem;
+        text-align: center;
+    }
+
+    /* Dynamic Upload */
+    .dynamic-upload {
+        padding: 1.5rem 1rem;
+    }
+
+    /* Report */
+    .report-content {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Extra small screens */
+    .app-header h1 {
+        font-size: 1rem;
+    }
+
+    .nav-btn {
+        font-size: 0.8rem;
+        padding: 0.75rem 0.25rem;
+    }
+
+    .view h2 {
+        font-size: 1.3rem;
+    }
+
+    .measurement-form {
+        padding: 1rem;
+    }
+
+    /* Single column stats */
+    .chart-stats,
+    .report-stats {
+        grid-template-columns: 1fr;
+    }
+
+    /* Smaller table text */
+    .logbook-table {
+        font-size: 0.75rem;
+    }
+
+    .logbook-table th,
+    .logbook-table td {
+        padding: 0.5rem 0.25rem;
+    }
+
+    /* Hide notes column on very small screens */
+    .logbook-table .notes-cell,
+    .logbook-table th:nth-child(7) {
+        display: none;
+    }
+}
+
+/* Landscape orientation on mobile */
+@media (max-width: 768px) and (orientation: landscape) {
+    .app-header {
+        padding: 0.5rem 1rem;
+    }
+
+    .app-header h1 {
+        font-size: 1rem;
+    }
+
+    .nav-btn {
+        padding: 0.5rem;
+    }
+
+    .chart-container {
+        height: 250px;
+    }
+}
+
+/* Touch-specific improvements */
+@media (hover: none) and (pointer: coarse) {
+    /* Increase spacing for touch targets */
+    .form-group {
+        margin-bottom: 1.75rem;
+    }
+
+    /* Larger tap targets for table actions */
+    .btn-delete {
+        min-height: 48px;
+        min-width: 48px;
+        padding: 0.75rem 1rem;
+    }
+
+    /* Prevent text selection on buttons */
+    .btn,
+    .nav-btn,
+    .logbook-table th {
+        -webkit-tap-highlight-color: transparent;
+        -webkit-touch-callout: none;
+        -webkit-user-select: none;
+        user-select: none;
+    }
+
+    /* Improve scrolling on touch devices */
+    .table-container {
+        -webkit-overflow-scrolling: touch;
+    }
+}
+
+/* Print styles */
+@media print {
+    .app-header,
+    .app-nav,
+    .app-footer,
+    .btn,
+    .export-controls,
+    .logbook-controls,
+    .toast {
+        display: none !important;
+    }
+
+    .app-main {
+        padding: 0;
+    }
+
+    .view {
+        display: block !important;
+    }
+
+    .logbook-table {
+        page-break-inside: avoid;
+    }
+}

@@ -1,0 +1,162 @@
+/* Theme Styles */
+
+/* Light Theme (Default) */
+.light-theme {
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.light-theme .measurement-form,
+.light-theme .table-container,
+.light-theme .dynamic-upload,
+.light-theme .dynamic-content,
+.light-theme .report-content {
+    background-color: white;
+    color: #333;
+}
+
+.light-theme .form-info {
+    background-color: #f5f5f5;
+}
+
+.light-theme .logbook-table tr:hover {
+    background-color: #f5f5f5;
+}
+
+.light-theme .stat-card {
+    background-color: #f5f5f5;
+}
+
+/* Dark Theme */
+.dark-theme {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+}
+
+.dark-theme .app-header {
+    background-color: #1A4D8F;
+}
+
+.dark-theme .app-nav {
+    background-color: #2a2a2a;
+}
+
+.dark-theme .nav-btn {
+    color: #e0e0e0;
+}
+
+.dark-theme .nav-btn:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+.dark-theme .nav-btn.active {
+    background: rgba(255,255,255,0.15);
+    border-bottom-color: #1A4D8F;
+}
+
+.dark-theme .view h2 {
+    color: #e0e0e0;
+}
+
+.dark-theme .measurement-form,
+.dark-theme .table-container,
+.dark-theme .dynamic-upload,
+.dark-theme .dynamic-content,
+.dark-theme .report-content {
+    background-color: #2a2a2a;
+    color: #e0e0e0;
+}
+
+.dark-theme .form-group label {
+    color: #e0e0e0;
+}
+
+.dark-theme .form-group input,
+.dark-theme .form-group select,
+.dark-theme .form-group textarea,
+.dark-theme .search-input,
+.dark-theme .filter-select {
+    background-color: #333;
+    color: #e0e0e0;
+    border-color: #444;
+}
+
+.dark-theme .form-group input:focus,
+.dark-theme .form-group select:focus,
+.dark-theme .form-group textarea:focus {
+    border-color: #1A4D8F;
+}
+
+.dark-theme .form-info {
+    background-color: #333;
+}
+
+.dark-theme .form-info p {
+    color: #e0e0e0;
+}
+
+.dark-theme .logbook-table th {
+    background-color: #1A4D8F;
+}
+
+.dark-theme .logbook-table td {
+    border-bottom-color: #444;
+}
+
+.dark-theme .logbook-table tr:hover {
+    background-color: #333;
+}
+
+.dark-theme .stat-card {
+    background-color: #333;
+}
+
+.dark-theme .stat-card h3,
+.dark-theme .stat-card h4 {
+    color: #e0e0e0;
+}
+
+.dark-theme .stat-card.optimal {
+    background-color: #1b5e20;
+}
+
+.dark-theme .stat-card.low {
+    background-color: #f57f17;
+}
+
+.dark-theme .stat-card.critical {
+    background-color: #b71c1c;
+}
+
+.dark-theme .empty-state {
+    color: #999;
+}
+
+.dark-theme .help-text {
+    color: #999;
+}
+
+.dark-theme .report-header h3 {
+    color: #e0e0e0;
+}
+
+.dark-theme .app-footer {
+    background-color: #2a2a2a;
+}
+
+/* Ensure proper contrast for accessibility */
+.dark-theme .btn-primary {
+    background-color: #1A4D8F;
+}
+
+.dark-theme .btn-primary:hover {
+    background-color: #154070;
+}
+
+.dark-theme .btn-secondary {
+    background-color: #5A5A5A;
+}
+
+.dark-theme .btn-secondary:hover {
+    background-color: #404040;
+}
